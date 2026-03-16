@@ -7,3 +7,5 @@ def add_task(task):
 def get_tasks():
     return tasks
 
+def delete_taks(task):
+    tasks.remove(task)
